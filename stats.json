@@ -1,13 +1,8 @@
 {
-  "total_checked": 688,
-  "total_new": 224,
-  "last_run": "2026-12-06 18:25:37",
+  "total_checked": 690,
+  "total_new": 225,
+  "last_run": "2026-12-08 01:01:52",
   "runs": [
-    {
-      "timestamp": "2026-10-26 09:32:33",
-      "checked": 2,
-      "new": 2
-    },
     {
       "timestamp": "2026-10-26 16:24:22",
       "checked": 8,
@@ -502,6 +497,11 @@
       "timestamp": "2026-12-06 18:25:37",
       "checked": 1,
       "new": 0
+    },
+    {
+      "timestamp": "2026-12-08 01:01:52",
+      "checked": 2,
+      "new": 1
     }
   ]
 }
